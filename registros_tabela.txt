@@ -1,0 +1,2 @@
+Nome	Gênero	Tipo	CriadoEm
+Pedro	Masculino	Aluno	12-11-2025 18:26:20
